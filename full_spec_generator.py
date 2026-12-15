@@ -101,6 +101,8 @@ def augment(seg):
 
 # 
 def assign_splits(files):
+    # Pretty helpful for doing some class sorting
+    # https://alpopkes.com/posts/python/magical_universe/day_47_to_48_defaultdict/
     by_class = defaultdict(list)
     for f in sorted(files):
         by_class[define_the_label(f)].append(f)
